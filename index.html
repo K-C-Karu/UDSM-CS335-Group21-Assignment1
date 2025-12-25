@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html class="h-dvh m-0">
+    <head>
+        <title>Group21-Simple Info Hub-Landing Page</title>
+        <meta charset="UTF-8">
+        <link href="style.css" rel="stylesheet" type="text/css">
+        <style>
+            .hero {
+                background: linear-gradient(to right, rgb(168, 85, 247), rgb(99, 102, 241));
+                color: white;
+                padding-top: 5rem;
+                padding-bottom: 5rem;
+            }
+            .hero-container {
+                max-width: 1200px; 
+                margin:auto;
+                padding-left: 1.5rem;  
+                padding-right: 1.5rem;
+
+                display: flex;         
+                flex-direction: column;
+                align-items: center;   
+            }
+
+            .hero-subcontainer {
+                width: 100%;        
+            }
+          
+            .hero-subcontainer > * + * {
+                margin-top: 1.5rem;  
+            }
+
+            .hero-subcontainer div > * + * {
+                margin-left: 1rem; 
+            }
+
+            .btn {
+                background-color:transparent;
+                padding: 0.5rem 1.5rem;  
+                border: 0.0625rem solid white; 
+                border-radius: 0.25rem;              
+                font-weight: 600;               
+                cursor: pointer;
+                transition: background-color 0.2s ease;
+            }
+
+            .btn:hover {
+                background-color: rgb(255, 255, 255); 
+                color: rgb(79, 70, 229);
+            }
+
+            .features {
+                padding-top: 5rem;              
+                padding-bottom: 5rem;
+                background-color: rgb(249, 250, 251); 
+            }
+
+            .features-container {
+                width: 100%;
+                max-width: 100%;
+                margin-left: auto;
+                margin-right: auto;
+                padding-left: 1.5rem;
+                padding-right: 1.5rem;
+                text-align: center;
+            }
+            @media (min-width: 640px) {
+                .features-container {
+                    max-width: 640px;
+                }
+            }
+            .features-subcontainer {
+                display: grid;
+                gap: 2rem;
+            }
+
+            @media (min-width: 768px) {
+                .hero-container {
+                    flex-direction: row; 
+                }
+
+                .hero-subcontainer {
+                    width: 50%;      
+                }
+
+                .features-container {
+                    max-width: 768px;
+                }
+                
+                .features-subcontainer {
+                    grid-template-columns: repeat(3, 1fr);
+                }
+            }
+
+            .features-card {
+                background-color: rgb(255, 255, 255);
+                padding: 1.5rem;       
+                border-radius: 0.25rem; 
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+                transition: all 0.2s ease-in-out;
+            }
+
+            .features-card:hover {
+                box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
+            }
+
+            .features-card div {
+                color: #4f46e5;
+                font-size: 1.875rem;
+                line-height: 2.25rem;
+                margin-bottom: 1rem;
+            }
+
+            footer{
+                text-align: center;
+                font-size: 0.875rem;  
+                line-height: 1.25rem; 
+                margin-top: auto;
+                padding: 0.75rem 0;  
+                width: 100%;
+                border-top: 1px solid rgb(55, 65, 81);   
+                background-color: rgb(17, 24, 39);      
+                color: rgb(156, 163, 175);
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <div class="navcontainer">
+                <h1>Group21</h1>
+                <div class="tabs-container">
+                    <ul class="nav-tabs">
+                        <li><a class="nav-links" href="index.html">Home</a></li>
+                        <li><a class="nav-links" href="#">About</a></li>
+                        <li><a class="nav-links" href="#">Services</a></li>
+                    </ul> 
+                </div>
+                <div class="menu-container">   
+                    <ul class="nav-list">
+                        <li><a class="nav-links" href="#">Gallery</a></li>
+                        <li><a class="nav-links" href="#">News</a></li>
+                        <li><a class="nav-links" href="#">Events</a></li>
+                        <li><a class="nav-links" href="#">Subscribe</a></li>
+                        <li><a class="nav-links" href="#">FAQs</a></li>
+                        <li><a class="nav-links" href="#">Blog</a></li>
+                        <li><a class="nav-links" href="#">Contacts</a></li>
+                        <li><a class="nav-links" href="#">Feedback</a></li>
+                    </ul>
+                    
+                    <button class="menu-btn"><img src="images/icons/menu_icon.png" ></button>                  
+                </div>
+            </div>
+        </nav>
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-subcontainer">
+                    <h1 style="font-size: 2.25rem; line-height: 1.25; font-weight: 700;">Everything You Need, In One Place</h1>
+                    <p style="font-size: 1.125rem;">Stay informed with easy access to key information, updates, and helpful resources.</p>
+                    <div>
+                        <a><button class="btn">Explore Now</button></a>
+                        <a><button class="btn">About the Platform</button></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="features">
+            <div class="features-container">
+                <h2 class="font-size: 1.875rem;line-height: 2.25rem;font-weight: 700;margin-bottom: 1.5rem;">Why Choose Us</h2>
+                <p class="color: #4b5563;margin-bottom: 3rem;">We share clear, useful, and up-to-date information to help visitors stay informed easily and quickly.</p>
+
+                <div class="features-subcontainer">
+                    <div class="features-card">
+                        <div><i class="fas fa-rocket"></i></div>
+                        <h3 class="font-weight: 600; font-size: 1.125rem; line-height: 1.75rem; margin-bottom: 0.5rem;">Easy To Use</h3>
+                        <p class="color: #4b5563;">Simple layout that makes it easy for anyone to find information without confusion.</p>
+                    </div>
+                    <div class="features-card">
+                        <div><i class="fas fa-shield-alt"></i></div>
+                        <h3 class="font-weight: 600; font-size: 1.125rem; line-height: 1.75rem; margin-bottom: 0.5rem;">Reliable Information</h3>
+                        <p class="color: #4b5563;">All content is well organized and regularly updated to ensure accuracy and trust.</p>
+                    </div>
+                    <div class="features-card">
+                        <div><i class="fas fa-cogs"></i></div>
+                        <h3 class="font-weight: 600; font-size: 1.125rem; line-height: 1.75rem; margin-bottom: 0.5rem;">Quick Access</h3>
+                        <p class="color: #4b5563;">Information is available in one place, saving time and making browsing convenient.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer>
+                © 2025 Group21. All rights reserved.
+        </footer>
+        <script>
+            const btn = document.querySelector(".menu-btn");
+            const nav = document.querySelector(".nav-list");
+
+            // Toggle menu when button is clicked
+            btn.addEventListener("click", (e) => {
+                e.stopPropagation(); // prevent document click from firing
+                nav.classList.toggle("active");
+            });
+
+            // Close menu when clicking outside
+            document.addEventListener("click", (e) => {
+                if (!nav.contains(e.target) && !btn.contains(e.target)) {
+                nav.classList.remove("active");
+                }
+            });
+        </script>
+    </body>
+</html>
