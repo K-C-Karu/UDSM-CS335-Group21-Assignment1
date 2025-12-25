@@ -115,7 +115,7 @@ nav {
     }
 }
 
-@media (min-width: 1150px) {
+@media (min-width: 1149px) {
     .menu-container {
         right:-3.25rem;
     }
